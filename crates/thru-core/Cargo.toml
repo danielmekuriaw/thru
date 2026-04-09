@@ -2,6 +2,7 @@
 name = "thru-core"
 version = "0.1.0"
 edition = "2021"
+license = "MIT"
 description = "Core types for the thru AI work state engine"
 
 [dependencies]

@@ -19,7 +19,6 @@ thru is a **local-first shared-state runtime for AI work**. The bar is:
 | **Core types** | thru-core | Issue -> code PR -> tests -> review |
 | **Store/workspace** | thru-store | Issue -> code PR -> tests -> review |
 | **Harvesting** | thru-harvest | Issue -> code PR -> tests -> review |
-| **Providers** | thru-provider | Issue -> code PR -> tests -> review |
 | **CLI** | thru-cli | Issue -> code PR -> tests -> review |
 | **Docs** | README, guides | PR (can be direct for small fixes) |
 | **Bug reports** | Issues | Use bug template |
@@ -46,13 +45,10 @@ cargo clippy --all-targets -- -D warnings
 ## Extension points
 
 - **New candidate kind** -- Add variant to `CandidateKind` in thru-core, add cue words in thru-harvest/src/score.rs
-- **New provider** -- Add module in thru-provider, register in the `ask()` dispatcher
 - **Custom promotion rules** -- Modify thresholds in thru-harvest/src/promote.rs
 - **New CLI command** -- Add to thru-cli/src/main.rs and thru-cli/src/commands.rs
 
 ## Code standards
-
-See [ENGINEERING_STANDARDS.md](ENGINEERING_STANDARDS.md) for full details.
 
 Key points:
 - `cargo fmt` required
@@ -64,6 +60,6 @@ Key points:
 ## Commit messages
 
 Use clear, descriptive commit messages. Examples:
-- `add streaming response support to thru-provider`
+- `improve handoff delta output formatting`
 - `fix candidate deduplication in promotion engine`
 - `update README with new branching commands`

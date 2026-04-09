@@ -476,6 +476,7 @@ Critical files: write to temp, flush, sync, atomic rename.
 
 ## 13. References
 
+- `PRODUCT_SPEC.md` — This document (product overview)
 - `THRU_SPEC.md` — Core standard (stable)
 - `WORKSPACE_SCHEMA.md` — Persisted artifact schemas
 - `CLI_REFERENCE.md` — Command reference

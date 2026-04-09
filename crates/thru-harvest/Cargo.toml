@@ -2,6 +2,7 @@
 name = "thru-harvest"
 version = "0.1.0"
 edition = "2021"
+license = "MIT"
 description = "Passive response harvesting and promotion for the thru AI work state engine"
 
 [dependencies]

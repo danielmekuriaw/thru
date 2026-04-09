@@ -2,6 +2,7 @@
 name = "thru-store"
 version = "0.1.0"
 edition = "2021"
+license = "MIT"
 description = "Workspace and state storage for the thru AI work state engine"
 
 [dependencies]

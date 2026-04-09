@@ -4,6 +4,8 @@
 
 Local-first. No cloud, no daemon. Extract decisions, risks, and next steps from any model response. Carry that memory between Claude, GPT, Cursor, and more.
 
+Open source under the [MIT License](LICENSE).
+
 > *Your work, your state, your control.*
 
 ## The 4-command workflow
@@ -21,10 +23,11 @@ thru handoff --delta
 
 1. **`thru init oauth-flow`** — Creates a task workspace. Add a goal: `thru add goal "Build OAuth with PKCE"`.
 2. **`thru paste claude`** — Ingest from clipboard. thru extracts decisions, risks, next steps automatically. No manual note-taking.
-3. **`thru handoff --delta`** — Shows what changed since the last handoff. Copy this into the next model. No re-explaining.
+3. **`thru handoff --delta`** (or **`thru export --delta`**) — Shows what changed since the last handoff/export. Copy into the next model. No re-explaining.
 
-**Output you'll see from `paste`:**
+**Output you'll see from `paste`** (clipboard uses `pbpaste` on **macOS**; elsewhere use `thru ingest <file> --source <name>`):
 
+- **Reasoning extracted from …** — Intro line framing automatic extraction
 - **New reasoning** — What the model just said (decisions, risks, next steps)
 - **Reinforced** — What got stronger (confidence boosted)
 - **Promoted to shared task memory** — Now canonical
@@ -79,8 +82,12 @@ Inside a git repo, `thru init` detects the repo and enables repo-aware anchors f
 
 - **Local-first** — Everything in `.thru/`. No cloud, no daemon
 - **Reasoning-first** — Decisions, risks, next steps, not just chat
-- **Delta-first** — `paste`, `updates`, `handoff --delta`, `reasoning --delta` answer "what changed?"
-- **Agent-friendly** — `--json` on all important commands; see [AGENT_INTEGRATION.md](AGENT_INTEGRATION.md)
+- **Delta-first** — `updates`, `handoff --delta` / `export --delta`, `reasoning --delta`, `continue --delta`
+- **Export** — `thru export` and `export --delta --json` / `--copy` (macOS) for switching tools
+- **Repo-aware init** — Detects git; stores repo metadata; coding handoffs include file anchors
+- **Agent-friendly** — `--json` on important commands; see [AGENT_INTEGRATION.md](AGENT_INTEGRATION.md)
+- **Evaluation** — `thru eval-fixture <path>` and [eval/](eval/) fixtures for regression checks
+- **Deterministic core** — Heuristic harvest only; no LLM calls in the default path
 
 ## Quick start (full)
 
@@ -179,12 +186,17 @@ For strict CI gating, use `thru diff --json --schema-version 1.0` to fail on uns
 Exit codes: `0` success, `2` schema mismatch, `1` other errors.
 Storage reliability guarantees (workspace lock + atomic writes): `docs/reliability.md`.
 UX quality targets and benchmark interpretation: `docs/ux-metrics.md`.
-Specification split:
-- `THRU_SPEC.md` (stable standard)
-- `WORKSPACE_SCHEMA.md` (persisted artifacts)
-- `CLI_REFERENCE.md` (reference CLI behavior)
-- `DEFAULT_PIPELINE.md` (default heuristic policy, non-normative)
-`THRU_SPEC.md` also includes a compact **Stable Guarantees vs Tunable Defaults** matrix for integrators.
+
+**Documentation**
+
+- [PRODUCT_SPEC.md](PRODUCT_SPEC.md) — Product behavior and contracts (overview)
+- [THRU_SPEC.md](THRU_SPEC.md) — Stable standard
+- [WORKSPACE_SCHEMA.md](WORKSPACE_SCHEMA.md) — Persisted artifacts
+- [CLI_REFERENCE.md](CLI_REFERENCE.md) — CLI reference
+- [DEFAULT_PIPELINE.md](DEFAULT_PIPELINE.md) — Default ingest/heuristic policy (non-normative)
+- [ARCHITECTURE.md](ARCHITECTURE.md) — Crate layout and data flow
+- [AGENT_INTEGRATION.md](AGENT_INTEGRATION.md) — Automation and JSON
+- [eval/README.md](eval/README.md) — Release evaluation fixtures
 
 Supported render styles:
 
@@ -200,7 +212,7 @@ Supported render styles:
 3. **Import response** with `thru ingest` (file or stdin)
 4. **thru harvests reasoning artifacts locally** -- segments response, scores cues, emits candidates
 5. **Candidates promote** -- high-confidence/reinforced items move to canonical state
-6. **Switch freely** -- next handoff frame carries updated task memory
+6. **Switch freely** — next `handoff` or `export` carries updated task memory
 
 ## Workspace layout
 
@@ -218,9 +230,11 @@ Supported render styles:
       config.toml
       ops.log
       candidates.jsonl
+      handoff-marker.json   # baseline for --delta
       responses/
         000001.json
-        000002.json
+      snapshots/
+        *.json
 ```
 
 ## Config layering and profile examples
@@ -294,4 +308,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for full setup and contribution flow.
 
 ## License
 
-Apache-2.0 or MIT
+[MIT](LICENSE)

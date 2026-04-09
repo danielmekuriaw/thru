@@ -9,32 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Initial release
-- Infrastructure-quality docs: ENGINEERING_STANDARDS, CODE_OF_CONDUCT, RELEASING, ROADMAP
-- Build and development section in README
-- Test vector documentation (fixtures/README.md)
-- Golden test for render output (minimal-with-atom.claude.golden)
-- Fuzz target for JSON parsing (fuzz/fuzz_targets/fuzz_parse_json.rs)
-- Comprehensive doc comments on public API (types, modules, functions)
-- rust-version = "1.70" in workspace
-- thru-core: manifest, atoms, objects, validation, delta apply, profiles, pack (CBOR), signatures
-- thru-cli: init, extract, validate, render, pack
-- JSON schemas for manifest and object
-- Test vectors (valid/invalid fixtures)
-- Property tests (proptest)
-- Criterion benchmarks
-- Unknown object kinds and atom types preserved
-- Documentation: SPEC, ARCHITECTURE, IMPLEMENTER_GUIDE, THREAT_MODEL, CONTRIBUTING, SECURITY, GOVERNANCE
+- Local task workspace (`.thru/`), harvest pipeline, handoff/export, reasoning graph
+- CLI: `init`, `paste`, `ingest`, `handoff`, `export` (with `--delta`, `--copy`, `--json`), `reasoning`, `continue`, `updates`, `demo`, `eval-fixture`, and supporting commands
+- Agent-oriented JSON outputs and [AGENT_INTEGRATION.md](AGENT_INTEGRATION.md)
+- Evaluation fixtures under [eval/](eval/) (see [eval/README.md](eval/README.md))
 
-### Security
+## [0.1.0] — TBD
 
-- No telemetry or network calls in core
-- Threat model documented
-
-## [0.1.0] - TBD
-
-First stable release.
-
----
-
-Categories: Added, Changed, Deprecated, Removed, Fixed, Security
+Initial public release.
