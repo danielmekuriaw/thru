@@ -1,0 +1,1 @@
+Extract auth logic into shared module

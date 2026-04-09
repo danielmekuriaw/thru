@@ -1,0 +1,7 @@
+Good plan. I've stubbed the module. Next:
+
+Next step: Add unit tests for auth module
+Next step: Update middleware to use new module
+Constraint: Must support both JWT and API key auth
+
+We should also document the migration path for consumers. The old middleware API stays the same, we're just delegating to the new module internally.

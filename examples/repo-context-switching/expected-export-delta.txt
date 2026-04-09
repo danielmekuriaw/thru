@@ -1,0 +1,9 @@
+What changed since the last handoff:
+
+Baseline: `.thru/tasks/oauth-flow/snapshots/<timestamp>.json`
+
+decision:
++ Use feature-flag rollout for refresh token rotation
+
+question:
++ Should refresh tokens rotate on every renewal?

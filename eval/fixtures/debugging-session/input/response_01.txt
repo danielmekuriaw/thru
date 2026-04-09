@@ -1,0 +1,7 @@
+I've been looking at the 500 errors. First I ruled out database deadlock — the logs don't show any lock waits. Same for memory leak, the heap is stable.
+
+Decision: Ruled out database deadlock and memory leak
+Next step: Check Redis connection pool under load
+Risk: Redis pool might be exhausted during peak traffic
+
+Look at src/redis/pool.rs and src/checkout/service.rs — the checkout service creates a new connection per request and the pool might be too small.

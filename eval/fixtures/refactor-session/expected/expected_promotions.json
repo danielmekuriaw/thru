@@ -1,0 +1,8 @@
+{
+  "description": "Items that should be promoted.",
+  "items": [
+    {"kind": "constraint", "text_substring": "breaking"},
+    {"kind": "decision", "text_substring": "auth"},
+    {"kind": "next_step", "text_substring": "unit tests"}
+  ]
+}

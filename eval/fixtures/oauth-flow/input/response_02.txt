@@ -1,0 +1,9 @@
+I agree with the PKCE approach. For rollout, I recommend:
+
+Decision: Use feature-flag rollout for refresh token rotation
+Risk: Mobile session recovery may regress during rollout
+Next step: Add integration tests for renewal path before enabling the flag
+
+Open question: Should refresh tokens rotate on every renewal, or only on explicit refresh?
+
+Relevant files: src/auth/pkce.ts, src/auth/refresh.ts, tests/auth_refresh.test.ts

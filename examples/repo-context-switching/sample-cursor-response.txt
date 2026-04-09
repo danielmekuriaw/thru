@@ -1,0 +1,6 @@
+I recommend using PKCE for public OAuth clients. It avoids storing secrets in the client.
+
+Decision: Use PKCE for public OAuth clients
+Risk: Mobile session recovery may regress if we change refresh token behavior
+Next step: Add integration tests for renewal path
+Consider updating src/auth/pkce.ts and src/auth/refresh.ts for the implementation.

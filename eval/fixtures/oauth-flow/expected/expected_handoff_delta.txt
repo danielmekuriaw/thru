@@ -1,0 +1,8 @@
+# Key phrases that should appear in thru handoff --delta after ingest + handoff baseline.
+# One phrase per line.
+What changed since the last handoff
+decision
+PKCE
+risk
+next
+integration

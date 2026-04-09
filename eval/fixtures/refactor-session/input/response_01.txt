@@ -1,0 +1,7 @@
+For the auth refactor, I'd extract JWT and API key logic into src/auth/mod.rs, src/auth/jwt.rs, and src/auth/api_key.rs.
+
+Constraint: No breaking changes to existing API
+Decision: Extract auth into shared module with both JWT and API key support
+Next step: Create src/auth/mod.rs and move JWT logic to src/auth/jwt.rs
+
+We'll need to update src/api/middleware.rs to use the new module. The middleware currently has inline auth checks.

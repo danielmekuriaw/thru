@@ -1,0 +1,10 @@
+{
+  "description": "Key findings that should be extracted from responses. At least these should appear.",
+  "items": [
+    {"kind": "decision", "text_substring": "PKCE"},
+    {"kind": "decision", "text_substring": "feature-flag"},
+    {"kind": "risk", "text_substring": "Mobile session recovery"},
+    {"kind": "next_step", "text_substring": "integration tests"},
+    {"kind": "question", "text_substring": "refresh tokens rotate"}
+  ]
+}

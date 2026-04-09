@@ -1,0 +1,15 @@
+Solution logic
+
+Objective
+└─ Goal: Implement OAuth PKCE flow for public clients
+
+Supported by decisions
+├─ Decision: Use PKCE for public OAuth clients
+│  ├─ Introduces risk: Mobile session recovery may regress
+│  └─ Drives action: Add integration tests for renewal path
+└─ Decision: Use feature-flag rollout for refresh token rotation
+   ├─ Introduces risk: Mobile session recovery may regress
+   └─ Drives action: Add integration tests for renewal path
+
+Open questions
+- Should refresh tokens rotate on every renewal?

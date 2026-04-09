@@ -1,0 +1,7 @@
+{
+  "description": "Key elements that should appear in reasoning output.",
+  "objective_contains": "PKCE",
+  "decisions_contain": ["PKCE"],
+  "risks_contain": ["Mobile session"],
+  "next_steps_contain": ["integration tests"]
+}

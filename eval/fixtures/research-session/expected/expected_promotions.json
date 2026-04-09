@@ -1,0 +1,7 @@
+{
+  "description": "Items that should be promoted.",
+  "items": [
+    {"kind": "decision", "text_substring": "RAG"},
+    {"kind": "next_step", "text_substring": "Benchmark"}
+  ]
+}

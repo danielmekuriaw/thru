@@ -1,0 +1,8 @@
+profile = "coding"
+
+[harvest]
+min_confidence = 0.65
+max_findings_per_ingest = 6
+
+[render]
+style = "coding"

@@ -1,0 +1,7 @@
+profile = "planning"
+
+[harvest]
+min_confidence = 0.66
+
+[render]
+style = "planning"

@@ -1,0 +1,3 @@
+What changed since the last handoff
+OR
+No memory deltas

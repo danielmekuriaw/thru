@@ -1,0 +1,6 @@
+{
+  "description": "Key elements for research reasoning.",
+  "objective_contains": "RAG",
+  "decisions_contain": ["RAG"],
+  "next_steps_contain": ["Benchmark"]
+}

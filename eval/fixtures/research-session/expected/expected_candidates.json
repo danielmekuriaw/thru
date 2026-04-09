@@ -1,0 +1,11 @@
+{
+  "description": "Key findings from research session.",
+  "items": [
+    {"kind": "decision", "text_substring": "RAG"},
+    {"kind": "decision", "text_substring": "fine-tuning"},
+    {"kind": "question", "text_substring": "latency"},
+    {"kind": "question", "text_substring": "knowledge base"},
+    {"kind": "next_step", "text_substring": "Benchmark"},
+    {"kind": "next_step", "text_substring": "A/B"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Key findings from debugging session.",
+  "items": [
+    {"kind": "decision", "text_substring": "Redis"},
+    {"kind": "decision", "text_substring": "pool"},
+    {"kind": "risk", "text_substring": "timeout"},
+    {"kind": "next_step", "text_substring": "pool size"},
+    {"kind": "next_step", "text_substring": "circuit breaker"},
+    {"kind": "next_step", "text_substring": "integration test"}
+  ]
+}

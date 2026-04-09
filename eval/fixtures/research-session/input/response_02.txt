@@ -1,0 +1,7 @@
+Good point on hybrid. A few more considerations:
+
+Open question: How often does the knowledge base change?
+Next step: Run A/B test with small fine-tuned model
+Risk: Fine-tuning can overfit to training distribution
+
+The benchmark should include both cold and warm cache scenarios. And for the A/B test, make sure the baseline is your current RAG setup.

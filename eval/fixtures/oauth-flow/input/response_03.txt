@@ -1,0 +1,1 @@
+Quick follow-up: the integration tests should cover both the happy path and the token expiry edge case. Also verify that src/auth/refresh.ts handles the PKCE code_verifier correctly when exchanging the authorization code.

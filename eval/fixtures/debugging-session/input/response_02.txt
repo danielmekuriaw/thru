@@ -1,0 +1,7 @@
+Confirmed. The Redis pool is exhausting under load. I see "connection pool exhausted" in the logs when we hit 50 concurrent requests.
+
+Decision: Redis connection pool exhaustion is the cause
+Next step: Increase pool size in config.toml
+Risk: Downstream timeout might also be too short — we're seeing 504s from the payment service
+
+We should also add a circuit breaker for the downstream payment service. And add an integration test that simulates the load scenario.

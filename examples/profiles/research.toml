@@ -1,0 +1,7 @@
+profile = "research"
+
+[harvest]
+min_confidence = 0.72
+
+[render]
+style = "research"

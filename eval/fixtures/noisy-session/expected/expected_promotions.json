@@ -1,0 +1,4 @@
+{
+  "description": "Noisy session: should NOT promote ambiguous fluff. Empty or minimal.",
+  "items": []
+}

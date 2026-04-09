@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/thru-core",
+    "crates/thru-store",
+    "crates/thru-harvest",
+    "crates/thru-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+authors = ["thru contributors"]
+license = "Apache-2.0 OR MIT"
+repository = "https://github.com/thru-protocol/thru"
+rust-version = "1.75"

@@ -1,0 +1,8 @@
+{
+  "description": "Items that should be promoted to canonical state after full ingest.",
+  "items": [
+    {"kind": "decision", "text_substring": "PKCE"},
+    {"kind": "risk", "text_substring": "Mobile session recovery"},
+    {"kind": "next_step", "text_substring": "integration tests"}
+  ]
+}

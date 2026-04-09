@@ -1,0 +1,6 @@
+What changed since the last handoff
+decision
+Redis
+next
+pool
+circuit breaker

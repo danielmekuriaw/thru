@@ -1,0 +1,10 @@
+{
+  "description": "Key findings from refactor session.",
+  "items": [
+    {"kind": "constraint", "text_substring": "breaking"},
+    {"kind": "constraint", "text_substring": "JWT"},
+    {"kind": "decision", "text_substring": "auth"},
+    {"kind": "next_step", "text_substring": "unit tests"},
+    {"kind": "next_step", "text_substring": "middleware"}
+  ]
+}

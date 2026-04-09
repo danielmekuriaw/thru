@@ -1,0 +1,7 @@
+# Key phrases that should appear in thru updates output after ingesting all responses.
+# One phrase per line. Evaluation checks that each appears (case-insensitive).
+response ingested
+candidate
+PKCE
+integration tests
+Mobile session

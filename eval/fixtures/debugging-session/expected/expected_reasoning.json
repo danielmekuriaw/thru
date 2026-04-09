@@ -1,0 +1,5 @@
+{
+  "description": "Key elements for debugging reasoning.",
+  "objective_contains": "500",
+  "decisions_contain": ["redis", "pool", "connection", "exhaust", "decision", "next"]
+}

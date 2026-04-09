@@ -1,0 +1,8 @@
+{
+  "description": "Items that should be promoted.",
+  "items": [
+    {"kind": "decision", "text_substring": "Redis"},
+    {"kind": "next_step", "text_substring": "pool"},
+    {"kind": "next_step", "text_substring": "circuit breaker"}
+  ]
+}

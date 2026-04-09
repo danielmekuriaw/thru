@@ -1,0 +1,8 @@
+For your use case, RAG has some clear advantages: faster to iterate, no retraining when the knowledge base changes. But fine-tuning can give better consistency for domain-specific phrasing.
+
+Decision: RAG is faster to iterate
+Decision: Fine-tuning gives better consistency for domain phrasing
+Open question: What is your latency budget?
+Next step: Benchmark RAG retrieval latency
+
+I'd also consider a hybrid — RAG for retrieval, small fine-tuned model for response formatting.
